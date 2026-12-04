@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="6.0.1"></a>
+## [6.0.1](https://www.github.com/JaCraig/Holmes/releases/tag/v6.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([f1eb758](https://www.github.com/JaCraig/Holmes/commit/f1eb758b79a9be4a77175c42c02830cfa68476fe))
+
+### Other
+
+* Merge pull request #445 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([2164ac4](https://www.github.com/JaCraig/Holmes/commit/2164ac4af4779495dafd291dd82fbfd351dd1518))
+* Change Dependabot workflow trigger to pull_request ([d4887d3](https://www.github.com/JaCraig/Holmes/commit/d4887d36d585b52a8ff59e6eaf5bfb21eb190573))
+
 <a name="6.0.0"></a>
 ## [6.0.0](https://www.github.com/JaCraig/Holmes/releases/tag/v6.0.0) (2026-11-13)
 
